@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+/* HTML5 elementi */
+header, footer, nav, article, section, main {
+    display: block;
+}
+
+/* Header */
+header {
+    background-color: #1e1e1e;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigacija */
+nav ul {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    list-style: none;
+    background-color: #333;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+}
+
+/* Glavni del */
+main {
+    padding: 20px;
+    display: grid;
+    gap: 20px;
+}
+
+/* Grid za člane in albume */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* Kartice za člane ali albume */
+.card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+}
+
+/* Footer */
+footer {
+    background-color: #1e1e1e;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+footer a {
+    color: #00acee;
+    margin: 0 5px;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Multimedija */
+video, audio {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Kontaktna forma */
+form {
+    display: grid;
+    gap: 10px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, textarea, button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #1e1e1e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* Odzivno oblikovanje */
+@media (max-width: 768px) {
+    nav ul {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 10px;
+    }
+}
